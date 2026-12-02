@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: GuildKeeper Kicker
+## Group: GuildKeeper
+## Notes: Removing members for GuildKeeper: the Remove Members page (one press per person), the kick list, the rules and standings. Needs GuildKeeper; takes a setup string from your guild lead.
+## Author: Blades of Law
+## Version: @project-version@
+## X-Curse-Project-ID: REPLACE_WITH_CURSEFORGE_PROJECT_ID
+## Dependencies: GuildKeeper
+## X-GuildKeeper-Core: 1
+## IconTexture: Interface\Icons\INV_Misc_Horn_01
+
+# A GuildKeeper plugin: GuildKeeper (## Dependencies) holds the code; this folder only switches it on.
+Kicker.lua
