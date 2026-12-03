@@ -4,7 +4,7 @@
 ## Notes: Removing members for GuildKeeper: the Remove Members page (one press per person), the kick list, the rules and standings. Needs GuildKeeper; takes a setup string from your guild lead.
 ## Author: Blades of Law
 ## Version: @project-version@
-## X-Curse-Project-ID: REPLACE_WITH_CURSEFORGE_PROJECT_ID
+## X-Curse-Project-ID: 1849461
 ## Dependencies: GuildKeeper
 ## X-GuildKeeper-Core: 1
 ## IconTexture: Interface\Icons\INV_Misc_Horn_01
