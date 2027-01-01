@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: GuildKeeper Kicker
 ## Group: GuildKeeper
-## Notes: Removing members for GuildKeeper: the Remove Members page (one press per person), the kick list, the rules and standings. Needs GuildKeeper; takes a setup string from your guild lead.
+## Notes: Removing members for GuildKeeper: the Remove Members page (one press per person), the kick list, the rules and standings. Needs GuildKeeper; takes a setup string from your guild lead. Guild lead mode in GuildKeeper's options switches this on itself: with it on, this entry can stay unticked.
 ## Author: Blades of Law
 ## Version: @project-version@
 ## X-Curse-Project-ID: 1849461
